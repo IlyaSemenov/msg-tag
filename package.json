@@ -1,6 +1,6 @@
 {
   "name": "msg-tag",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Compose messages with tagged template literals and render them as Mattermost Markdown, Telegram HTML, or plain text",
   "homepage": "https://github.com/IlyaSemenov/msg-tag#readme",
   "bugs": "https://github.com/IlyaSemenov/msg-tag/issues",
