@@ -1,0 +1,59 @@
+{
+  "name": "msg-tag",
+  "version": "0.0.0",
+  "description": "Compose messages with tagged template literals and render them as Mattermost Markdown, Telegram HTML, or plain text",
+  "homepage": "https://github.com/IlyaSemenov/msg-tag#readme",
+  "bugs": "https://github.com/IlyaSemenov/msg-tag/issues",
+  "license": "MIT",
+  "author": "Ilya Semenov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IlyaSemenov/msg-tag.git"
+  },
+  "files": [
+    "README.md",
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "prepare": "lefthook install",
+    "release": "changesets-release",
+    "types": "bun check && bun check -p tests",
+    "test": "bun test",
+    "test:package": "bun run build && bun test ./tests/package/consumer.package-test.ts",
+    "prepublishOnly": "bun run build",
+    "lint": "oxlint --fix && oxfmt",
+    "lint:check": "oxlint && oxfmt --check"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/core": "^0.18.5",
+    "@changesets/cli": "^3.2.0",
+    "@ilyasemenov/oxc-config": "^0.1.3",
+    "@mattermost/commonmark": "0.31.2-0",
+    "@tsconfig/bun": "^1.0.12",
+    "@types/bun": "^1.5.0",
+    "changesets-release": "^2.4.1",
+    "mattermost-marked": "github:mattermost/marked#467bc9e99fc75d69424188dfbea7fe0409a9fc15",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "publint": "^0.3.25",
+    "tsdown": "^0.23.11",
+    "typescript": "^7.1.2",
+    "typescript-6": "npm:typescript@6.0.3"
+  },
+  "engines": {
+    "bun": ">=1.4",
+    "node": ">=24"
+  },
+  "packageManager": "bun@1.5.0"
+}
