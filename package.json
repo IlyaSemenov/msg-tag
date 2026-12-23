@@ -44,6 +44,7 @@
     "@types/bun": "^1.5.0",
     "changesets-release": "^2.4.1",
     "mattermost-marked": "github:mattermost/marked#467bc9e99fc75d69424188dfbea7fe0409a9fc15",
+    "npm-consumer": "^1.0.3",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
     "publint": "^0.3.25",

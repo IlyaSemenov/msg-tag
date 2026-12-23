@@ -13,6 +13,7 @@
         "@types/bun": "^1.5.0",
         "changesets-release": "^2.4.1",
         "mattermost-marked": "github:mattermost/marked#467bc9e99fc75d69424188dfbea7fe0409a9fc15",
+        "npm-consumer": "^1.0.3",
         "oxfmt": "^0.83.0",
         "oxlint": "^1.98.0",
         "publint": "^0.3.25",
@@ -562,6 +563,8 @@
     "natural-compare": ["natural-compare@1.4.0", "", {}, "sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw=="],
 
     "natural-orderby": ["natural-orderby@5.0.0", "", {}, "sha512-kKHJhxwpR/Okycz4HhQKKlhWe4ASEfPgkSWNmKFHd7+ezuQlxkA5cM3+XkBPvm1gmHen3w53qsYAv+8GwRrBlg=="],
+
+    "npm-consumer": ["npm-consumer@1.0.3", "", { "dependencies": { "semver": "^7.8.6" } }, "sha512-HoDVU7IP3CMcZp6tpKLqCeg8yL9NmP296f8KrsueulLKz54cJGM47APGqam8ejzoA5kwE4YHGDMlK0ED5Vf5Hg=="],
 
     "object-inspect": ["object-inspect@1.14.0", "", {}, "sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ=="],
 
